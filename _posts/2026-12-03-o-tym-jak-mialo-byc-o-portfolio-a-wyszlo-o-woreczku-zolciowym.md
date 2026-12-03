@@ -2,7 +2,7 @@
 title: O tym, jak miało być o portfolio, a wyszło o woreczku żółciowym.
 layout: post-layout.html
 date: 2026-12-03T14:06:00.000+01:00
-updated: 2026-12-03T13:08:43.024Z
+updated: 2026-12-03T13:10:46.596Z
 ---
 <!-- cms-status: published -->
 <!-- cms-tags: ["życie","zdrowie","programowanie","codzienność","portfolio"] -->
@@ -20,17 +20,23 @@ Ano żółć mnie zalała.
 
 W sensie woreczek żółciowy. Podobno.
 
+<!-- more -->
+
+## Dziadek się nadwyrężył?
+
 Zaczęło się niewinnie. Robiłem sobie ćwiczenia i w pewnym momencie zaczęło mnie kłuć. Myślę se: kolka. Albo dziadek już tak stary, że się nadwyrężył przy próbie zrobienia czegoś więcej niż przejście od biurka do lodówki.
 
 Tylko że to kłucie nie chciało przejść. Jeden dzień, drugi, kolejne. No to, wbrew mojej naturalnej skłonności do czekania, aż problem sam sobie pójdzie, wybrałem się do lekarza.
 
 Pan doktor mnie ostukał, pomacał i w sumie nie bardzo wiedział, co to. Trzeba zrobić USG.
 
+## GTA VI i zagadka moich bebechów
+
 A USG to była heca straszna.
 
 Wchodzę do gabinetu, a pani doktor na dzień dobry wita mnie słowami:
 
-„**KUPIŁEŚ JUŻ PAN GTA VI? BO MÓJ STARY OD WCZORAJ NIE ISTNIEJE**”.
+**„KUPIŁEŚ JUŻ PAN GTA VI? BO MÓJ STARY OD WCZORAJ NIE ISTNIEJE”.**
 
 No i tak się powinno zaczynać wizyty lekarskie. Człowiek od razu zapomina, że przyszedł tu w sprawie swoich potencjalnie spierdolonych bebechów.
 
@@ -42,6 +48,8 @@ Ten blog to jednak rynsztok. Przepraszam.
 
 W każdym razie wyszło, że to prawdopodobnie zapalenie, więc z wynikami poszedłem do drugiego lekarza.
 
+## Wodecki, Markowski i woreczek żółciowy
+
 Drugi lekarz wyglądał jak połączenie Wodeckiego i Markowskiego z Perfectu. Naprawdę. Siedziałem tam i miałem cichą nadzieję, że zaraz zamiast o woreczku zaczniemy rozmawiać o muzyce i napiszemy nową „Autobiografię”. Tym razem moją. Tytuł roboczy: „Miałem dziesięć lat, gdy usłyszał o mnie świat, a teraz mnie kłuje pod żebrem”.
 
 No ale nic z tego. Pan doktor zdiagnozował zapalenie pęcherzyka i przepisał antybiotyk.
@@ -51,6 +59,8 @@ Wykupiłem, zacząłem zażywać i, o dziwo, zaczęło pomagać. Sukces medycyny
 Zaczęło mnie wszystko kurewsko swędzieć.
 
 No pięknie. Pewnie znowu mam kurwa uczulenie na jakiś tojad albo inne gówno. Człowiek chce sobie tylko spokojnie pochorować, a tu organizm musi dorzucić jeszcze dodatkową atrakcję.
+
+## Ale przynajmniej dobrze zjadłem
 
 Minęły jakieś dwa tygodnie i jest już o niebo lepiej. Czasem jeszcze zakłuje, ale bez tragedii. Dziadek żyje, dłubie i nawet usiadł napisać wpis, więc chyba nie jest najgorzej.
 
