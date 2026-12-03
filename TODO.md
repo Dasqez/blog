@@ -11,3 +11,5 @@ eleventyExcludeFromCollections: true
 - [x] Zmniejszyć pole odpowiedzi pod komentarzami.
 
 - [x] Zmniejszyć wysokość odpowiedzi pod komentarzami.
+
+- [x] Wyróżnić odpowiedzi wcięciem i strzałką.
