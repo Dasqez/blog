@@ -4,6 +4,8 @@ Ten plik opisuje rozwój bloga i panelu CMS. Jest aktualizowany przy każdej zmi
 
 ## Niewydane — stan na 2026-08-09
 
+- 2026-12-03, 1.0.6: Zmniejszono pionowe odstępy w odpowiedziach na komentarze.
+
 - 2026-12-03, 1.0.5: Zmniejszono pole odpowiedzi pod komentarzami i dopasowano je do treści oraz szerokości ekranu.
 
 ## 1.0.4 — 2026-12-03
