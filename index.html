@@ -37,7 +37,7 @@
                 <li><a href="#home" data-page="home" id="nav-home" class="active">Strona główna</a></li>
                 <li><a href="#about" data-page="about" id="nav-about">O mnie</a></li>
                 <li><a href="#contact" data-page="contact" id="nav-contact">Kontakt</a></li>
-                {% if site.newsletter.enabled %}<li><a href="#newsletter" data-page="newsletter" id="nav-newsletter">Newsletter</a></li>{% endif %}
+                <li><a href="#newsletter" data-page="newsletter" id="nav-newsletter">Newsletter</a></li>
             </ul>
             <!-- CMS_NAV_END -->
         </nav>
@@ -55,9 +55,9 @@
     {% include "pages/contact.liquid" %}
 </div>
 
-{% if site.newsletter.enabled %}<div id="page-newsletter" class="page-section">
+<div id="page-newsletter" class="page-section">
     {% include "pages/newsletter.liquid" %}
-</div>{% endif %}
+</div>
 <!-- CMS_PAGES_END -->
 
     {% assign showSocial = false %}
