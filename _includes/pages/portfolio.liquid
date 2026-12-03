@@ -1,40 +1,175 @@
-    <main class="portfolio-page">
-      <p class="eyebrow">Projekty i eksperymenty <span>01 — 14</span></p>
-      <h2>Portfolio<span class="title-dot">.</span></h2>
-      <p class="intro">Pomysły, które doczekały się własnego kawałka kodu. Od małych ułatwień codzienności po większe eksperymenty.</p>
-      <div class="table-wrap" role="region" tabindex="0" aria-label="Tabela projektów">
-        <table>
-          <thead><tr><th scope="col">Nazwa projektu</th><th scope="col">Ikona</th><th scope="col">Krótki opis</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">AI Radar</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-01.svg" alt=""></td><td>Znaleziska AI, limity i dobór narzędzi.</td></tr>
-          
-            <tr><th scope="row">Cyklo</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-02.svg" alt=""></td><td>Subskrypcje, abonamenty i nadchodzące płatności.</td></tr>
-          
-            <tr><th scope="row">Forma</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-03.png" alt=""></td><td>Domowy trener z planem ćwiczeń i historią postępów.</td></tr>
-          
-            <tr><th scope="row">Gmail Unsub</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-04.png" alt=""></td><td>Dodatek do wypisywania się z newsletterów w Gmailu.</td></tr>
-          
-            <tr><th scope="row">Kwit</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-05.svg" alt=""></td><td>Archiwum paragonów, faktur i gwarancji.</td></tr>
-          
-            <tr><th scope="row">Holocron Survivors</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-06.png" alt=""></td><td>Taktyczna gra akcji roguelite w stylu pixel art.</td></tr>
-          
-            <tr><th scope="row">MyTab</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-07.png" alt=""></td><td>Osobista strona startowa i menedżer zakładek.</td></tr>
-          
-            <tr><th scope="row">Ogarnij!</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-08.png" alt=""></td><td>Domowy harmonogram sprzątania w krótkich sesjach.</td></tr>
-          
-            <tr><th scope="row">PorówGrywarka</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-09.svg" alt=""></td><td>Porównywarka cen gier i książek.</td></tr>
-          
-            <tr><th scope="row">Project Atlas</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-10.png" alt=""></td><td>Dashboard monitorujący projekty i repozytoria.</td></tr>
-          
-            <tr><th scope="row">QUANTUM</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-11.png" alt=""></td><td>Aplikacja do nauki fizyki z lekcjami i quizami.</td></tr>
-          
-            <tr><th scope="row">Read Later</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-12.png" alt=""></td><td>Prywatna biblioteka artykułów zapisywanych lokalnie.</td></tr>
-          
-            <tr><th scope="row">Spokojny Portfel</th><td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-13.svg" alt=""></td><td>Asystent finansowy pomagający analizować inwestycje i kredyt.</td></tr>
-          
-            <tr><th scope="row">WAVES OS</th><td class="icon-cell"><span aria-label="Ikona w przygotowaniu">—</span></td><td>Środowisko aplikacji dla dotykowego urządzenia ESP32.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note">Na małym ekranie tabelę można przewijać w poziomie.</p>
-    </main>
+<style>
+    .portfolio-page {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 56rem;
+        margin-inline: auto;
+        padding: 2rem 1rem;
+    }
+
+    .portfolio-page > .about-text {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .portfolio-page .intro {
+        max-width: 65ch;
+    }
+
+    .portfolio-page .table-wrap {
+        overflow-x: auto;
+        margin-top: 1.5rem;
+        border: 1px solid currentColor;
+        border-color: color-mix(in srgb, currentColor 20%, transparent);
+        border-radius: 0.5rem;
+    }
+
+    .portfolio-page .table-wrap:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 3px;
+    }
+
+    .portfolio-page table {
+        width: 100%;
+        min-width: 28rem;
+        border-collapse: collapse;
+        font: inherit;
+    }
+
+    .portfolio-page th,
+    .portfolio-page td {
+        padding: 0.7rem 0.85rem;
+        text-align: left;
+        vertical-align: middle;
+        border-bottom: 1px solid currentColor;
+        border-bottom-color: color-mix(in srgb, currentColor 15%, transparent);
+    }
+
+    .portfolio-page thead th {
+        background: color-mix(in srgb, currentColor 6%, transparent);
+    }
+
+    .portfolio-page tbody tr:last-child > * {
+        border-bottom: 0;
+    }
+
+    .portfolio-page .icon-cell {
+        width: 3.5rem;
+        text-align: center;
+    }
+
+    .portfolio-page .icon {
+        display: block;
+        width: 2rem;
+        height: 2rem;
+        margin-inline: auto;
+        border-radius: 0.25rem;
+        object-fit: contain;
+    }
+
+    .portfolio-page .note {
+        display: none;
+        margin-top: 0.75rem;
+        font-size: 0.875em;
+    }
+
+    @media (max-width: 32rem) {
+        .portfolio-page .note {
+            display: block;
+        }
+    }
+</style>
+
+<main class="portfolio-page">
+    <div class="about-text">
+        <h2>Portfolio</h2>
+
+        <p class="intro">Pomysły, które doczekały się własnego kawałka kodu. Od małych ułatwień codzienności po większe eksperymenty.</p>
+
+        <div class="table-wrap" role="region" tabindex="0" aria-label="Tabela projektów">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Nazwa projektu</th>
+                        <th scope="col" class="icon-cell">Ikona</th>
+                        <th scope="col">Krótki opis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">AI Radar</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-01.svg" alt=""></td>
+                        <td>Znaleziska AI, limity i dobór narzędzi.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Cyklo</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-02.svg" alt=""></td>
+                        <td>Subskrypcje, abonamenty i nadchodzące płatności.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Forma</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-03.png" alt=""></td>
+                        <td>Domowy trener z planem ćwiczeń i historią postępów.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Gmail Unsub</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-04.png" alt=""></td>
+                        <td>Dodatek do wypisywania się z newsletterów w Gmailu.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Kwit</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-05.svg" alt=""></td>
+                        <td>Archiwum paragonów, faktur i gwarancji.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Holocron Survivors</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-06.png" alt=""></td>
+                        <td>Taktyczna gra akcji roguelite w stylu pixel art.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">MyTab</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-07.png" alt=""></td>
+                        <td>Osobista strona startowa i menedżer zakładek.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ogarnij!</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-08.png" alt=""></td>
+                        <td>Domowy harmonogram sprzątania w krótkich sesjach.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">PorówGrywarka</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-09.svg" alt=""></td>
+                        <td>Porównywarka cen gier i książek.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Project Atlas</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-10.png" alt=""></td>
+                        <td>Dashboard monitorujący projekty i repozytoria.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">QUANTUM</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-11.png" alt=""></td>
+                        <td>Aplikacja do nauki fizyki z lekcjami i quizami.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Read Later</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-12.png" alt=""></td>
+                        <td>Prywatna biblioteka artykułów zapisywanych lokalnie.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Spokojny Portfel</th>
+                        <td class="icon-cell"><img class="icon" src="/assets/portfolio/projekt-13.svg" alt=""></td>
+                        <td>Asystent finansowy pomagający analizować inwestycje i kredyt.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">WAVES OS</th>
+                        <td class="icon-cell"><span role="img" aria-label="Ikona w przygotowaniu">—</span></td>
+                        <td>Środowisko aplikacji dla dotykowego urządzenia ESP32.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="note">Na małym ekranie tabelę można przewijać w poziomie.</p>
+    </div>
+</main>
