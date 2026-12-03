@@ -2997,7 +2997,7 @@ function renderPages() {
       control.title = label;
       control.setAttribute("aria-label", label);
       control.innerHTML = `<i class="fa-solid ${icon}"></i>`;
-      const isHomePage = page.slug === "home";
+      const isHomePage = page.slug === "home" || page.slug === "portfolio";
       const wouldMoveAboveHome = direction === "up" && index === 1 && pages[0]?.slug === "home";
       control.disabled = isHomePage || wouldMoveAboveHome || (direction === "up" ? index === 0 : index === pages.length - 1);
       control.addEventListener("click", () => movePage(index, direction === "up" ? -1 : 1));
@@ -3114,12 +3114,12 @@ async function deleteSelectedPage() {
 async function movePage(index, offset) {
   const target = index + offset;
   if (target < 0 || target >= pages.length) return;
-  if (pages[index]?.slug === "home" || pages[target]?.slug === "home") return;
+  if (["home", "portfolio"].includes(pages[index]?.slug) || ["home", "portfolio"].includes(pages[target]?.slug)) return;
   const previous = [...pages];
   [pages[index], pages[target]] = [pages[target], pages[index]];
   renderPages();
   try {
-    await callPageApi(ADMIN_REORDER_PAGES_API_URL, { paths: pages.map((page) => page.path) });
+    await callPageApi(ADMIN_REORDER_PAGES_API_URL, { paths: pages.filter((page) => page.slug !== "portfolio").map((page) => page.path) });
     showToast({ title: "Strony", message: "Kolejność została zapisana.", type: "success" });
   } catch (error) {
     pages = previous;
@@ -3264,8 +3264,8 @@ async function savePage() {
       editedPage.sha = result.page.sha;
       if (selectedPage) selectedPage.sha = result.page.sha;
     }
-    if (!isCreatingNewPage && pages.length) {
-      await callPageApi(ADMIN_REORDER_PAGES_API_URL, { paths: pages.map((page) => page.path) });
+    if (!isCreatingNewPage && editedPage.path !== "_includes/pages/portfolio.liquid" && pages.length) {
+      await callPageApi(ADMIN_REORDER_PAGES_API_URL, { paths: pages.filter((page) => page.slug !== "portfolio").map((page) => page.path) });
     }
     pagesLoaded = false;
     isCreatingNewPage = false;

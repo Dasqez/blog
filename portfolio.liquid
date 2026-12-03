@@ -54,22 +54,8 @@ permalink: /portfolio/index.html
       <li><a href="/#about">O mnie</a></li>
       <li><a href="/#contact">Kontakt</a></li>
       {% if site.newsletter.enabled %}<li><a href="/#newsletter">Newsletter</a></li>{% endif %}
-      <li><a href="/portfolio/" class="active" aria-current="page">Portfolio</a></li>
     </ul></nav>
-    <main class="portfolio-page">
-      <p class="eyebrow">Projekty i eksperymenty <span>01 — {{ portfolio.size }}</span></p>
-      <h2>Portfolio<span class="title-dot">.</span></h2>
-      <p class="intro">Pomysły, które doczekały się własnego kawałka kodu. Od małych ułatwień codzienności po większe eksperymenty.</p>
-      <div class="table-wrap" role="region" tabindex="0" aria-label="Tabela projektów">
-        <table>
-          <thead><tr><th scope="col">Nazwa projektu</th><th scope="col">Ikona</th><th scope="col">Krótki opis</th></tr></thead>
-          <tbody>{% for project in portfolio %}
-            <tr><th scope="row">{{ project.name | escape }}</th><td class="icon-cell">{% if project.icon != blank %}<img class="icon" src="{{ project.icon }}" alt="">{% else %}<span aria-label="Ikona w przygotowaniu">—</span>{% endif %}</td><td>{{ project.description | escape }}</td></tr>
-          {% endfor %}</tbody>
-        </table>
-      </div>
-      <p class="note">Na małym ekranie tabelę można przewijać w poziomie.</p>
-    </main>
+    {% include "pages/portfolio.liquid" %}
   </div>
 </body>
 </html>
