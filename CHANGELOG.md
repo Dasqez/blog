@@ -4,6 +4,12 @@ Ten plik opisuje rozwój bloga i panelu CMS. Jest aktualizowany przy każdej zmi
 
 ## Niewydane — stan na 2026-08-09
 
+## 1.0.3 — 2026-12-03
+
+- 2026-12-03: Dopasowano wygląd portfolio do listy wpisów, zachowując treść projektów.
+
+## Wcześniejsze zmiany
+
 - 2026-12-03: Udostępniono edycję portfolio w panelu i usunięto zbędny link z nawigacji.
 
 - 2026-12-03: Dodano podstronę portfolio z tabelą projektów i ich ikonami.

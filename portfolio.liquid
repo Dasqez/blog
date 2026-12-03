@@ -40,6 +40,30 @@ permalink: /portfolio/index.html
     [data-theme="dark"] .portfolio-page tbody tr:nth-child(even) { background:#292722; }
     [data-theme="dark"] .portfolio-page tbody tr:hover { background:#39352f; }
     @media (max-width:700px) { .portfolio-page { padding-top:40px; } .portfolio-page th, .portfolio-page td { padding:16px; } .portfolio-page .intro { margin-bottom:26px; } }
+    /* Lista projektów korzysta z rytmu i typografii kart wpisów. */
+    .portfolio-page .table-wrap { overflow:visible; border:0; }
+    .portfolio-page table { min-width:0; }
+    .portfolio-page thead { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    .portfolio-page tbody { display:flex; flex-direction:column; gap:50px; }
+    .portfolio-page tbody tr { display:grid; grid-template-columns:180px minmax(0,1fr); grid-template-rows:auto 1fr; column-gap:40px; padding-bottom:50px; border-bottom:1px solid #eee; text-align:left; }
+    .portfolio-page tbody tr:last-child { padding-bottom:0; border-bottom:0; }
+    .portfolio-page tbody th, .portfolio-page tbody td { width:auto; padding:0; border:0; }
+    .portfolio-page tbody th { grid-column:2; grid-row:1; margin-bottom:12px; font-size:2rem; font-weight:700; line-height:1.2; }
+    .portfolio-page tbody .icon-cell { grid-column:1; grid-row:1 / span 2; display:flex; align-items:center; justify-content:center; width:180px; height:130px; border:1px solid #111; border-radius:4px; }
+    .portfolio-page tbody .icon { width:80px; height:80px; }
+    .portfolio-page tbody td:last-child { grid-column:2; grid-row:2; color:#333; font-size:1.05rem; }
+    .portfolio-page tbody tr:nth-child(even), .portfolio-page tbody tr:hover { background:transparent; }
+    .portfolio-page .note { display:none; }
+    [data-theme="dark"] .portfolio-page tbody tr, [data-theme="dark"] .portfolio-page tbody .icon-cell { border-color:#3b3b3b; }
+    [data-theme="dark"] .portfolio-page tbody tr:nth-child(even), [data-theme="dark"] .portfolio-page tbody tr:hover { background:transparent; }
+    [data-theme="dark"] .portfolio-page tbody td:last-child { color:inherit; }
+    @media (max-width:700px) {
+      .portfolio-page tbody { gap:32px; }
+      .portfolio-page tbody tr { grid-template-columns:80px minmax(0,1fr); column-gap:20px; padding-bottom:32px; }
+      .portfolio-page tbody th { font-size:1.45rem; }
+      .portfolio-page tbody .icon-cell { width:80px; height:80px; }
+      .portfolio-page tbody .icon { width:50px; height:50px; }
+    }
   </style>
 </head>
 <body>
