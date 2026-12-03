@@ -1,0 +1,75 @@
+---
+permalink: /portfolio/index.html
+---
+<!doctype html>
+<html lang="pl" data-theme="{{ site.theme | default: 'light' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — {{ site.name }}</title>
+  <meta name="description" content="Projekty i eksperymenty — portfolio {{ site.name }}.">
+  <link rel="canonical" href="{{ site.url }}/portfolio/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="{{ site.favicon }}">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .portfolio-page { padding: 58px 0 64px; }
+    .portfolio-page .eyebrow { display:flex; justify-content:space-between; gap:12px; margin:0 0 22px; color:#625b50; font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+    .portfolio-page h2 { font-size:clamp(2.8rem,6vw,4rem); line-height:1; margin:0 0 16px; letter-spacing:-.04em; }
+    .portfolio-page .title-dot { color:#9a6e46; }
+    .portfolio-page .intro { max-width:620px; color:#504b44; margin:0 0 38px; font-size:1.04rem; }
+    .portfolio-page .table-wrap { overflow-x:auto; border:1px solid #25221f; }
+    .portfolio-page table { width:100%; min-width:590px; border-collapse:collapse; text-align:left; }
+    .portfolio-page th, .portfolio-page td { padding:20px 24px; border:1px solid #d6d1c9; vertical-align:middle; }
+    .portfolio-page thead th { background:#f3f0e9; color:#504b44; font-size:11px; font-weight:700; letter-spacing:.11em; text-transform:uppercase; }
+    .portfolio-page tbody th { width:26%; font-size:1.08rem; }
+    .portfolio-page tbody td:last-child { color:#443f39; }
+    .portfolio-page tbody tr:nth-child(even) { background:#fbfaf7; }
+    .portfolio-page tbody tr:hover { background:#f4f0e8; }
+    .portfolio-page .icon-cell { width:96px; text-align:center; }
+    .portfolio-page .icon { width:42px; height:42px; object-fit:contain; vertical-align:middle; }
+    .portfolio-page .note { margin-top:14px; font-size:.8rem; }
+    .portfolio-page .table-wrap:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+    [data-theme="dark"] .portfolio-page .eyebrow, [data-theme="dark"] .portfolio-page .intro { color:#d5cec2; }
+    [data-theme="dark"] .portfolio-page .table-wrap { border-color:#c4bcb0; }
+    [data-theme="dark"] .portfolio-page th, [data-theme="dark"] .portfolio-page td { border-color:#665f56; }
+    [data-theme="dark"] .portfolio-page thead th { background:#39352f; color:#eee9e1; }
+    [data-theme="dark"] .portfolio-page tbody td:last-child { color:inherit; }
+    [data-theme="dark"] .portfolio-page tbody tr:nth-child(even) { background:#292722; }
+    [data-theme="dark"] .portfolio-page tbody tr:hover { background:#39352f; }
+    @media (max-width:700px) { .portfolio-page { padding-top:40px; } .portfolio-page th, .portfolio-page td { padding:16px; } .portfolio-page .intro { margin-bottom:26px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img class="site-logo{% if site.logo == blank %} site-favicon-logo{% endif %}" src="{% if site.logo != blank %}{{ site.logo }}{% else %}{{ site.favicon }}{% endif %}" alt="{% if site.logo != blank %}{{ site.name }}{% endif %}"{% if site.visibility.logo == false or site.logo == blank and site.visibility.favicon == false %} hidden{% endif %}>
+      <h1{% if site.visibility.name == false %} hidden{% endif %}>{{ site.name }}</h1>
+      <p{% if site.visibility.slogan == false %} hidden{% endif %}>{{ site.slogan }}</p>
+    </header>
+    <nav aria-label="Nawigacja główna"><ul>
+      <li><a href="/#home">Strona główna</a></li>
+      <li><a href="/#about">O mnie</a></li>
+      <li><a href="/#contact">Kontakt</a></li>
+      {% if site.newsletter.enabled %}<li><a href="/#newsletter">Newsletter</a></li>{% endif %}
+      <li><a href="/portfolio/" class="active" aria-current="page">Portfolio</a></li>
+    </ul></nav>
+    <main class="portfolio-page">
+      <p class="eyebrow">Projekty i eksperymenty <span>01 — {{ portfolio.size }}</span></p>
+      <h2>Portfolio<span class="title-dot">.</span></h2>
+      <p class="intro">Pomysły, które doczekały się własnego kawałka kodu. Od małych ułatwień codzienności po większe eksperymenty.</p>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="Tabela projektów">
+        <table>
+          <thead><tr><th scope="col">Nazwa projektu</th><th scope="col">Ikona</th><th scope="col">Krótki opis</th></tr></thead>
+          <tbody>{% for project in portfolio %}
+            <tr><th scope="row">{{ project.name | escape }}</th><td class="icon-cell">{% if project.icon != blank %}<img class="icon" src="{{ project.icon }}" alt="">{% else %}<span aria-label="Ikona w przygotowaniu">—</span>{% endif %}</td><td>{{ project.description | escape }}</td></tr>
+          {% endfor %}</tbody>
+        </table>
+      </div>
+      <p class="note">Na małym ekranie tabelę można przewijać w poziomie.</p>
+    </main>
+  </div>
+</body>
+</html>

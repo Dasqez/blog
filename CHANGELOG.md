@@ -4,6 +4,8 @@ Ten plik opisuje rozwój bloga i panelu CMS. Jest aktualizowany przy każdej zmi
 
 ## Niewydane — stan na 2026-08-09
 
+- 2026-12-03: Dodano podstronę portfolio z tabelą projektów i ich ikonami.
+
 ### Panel CMS i zarządzanie treścią
 
 - Dodano na stronie głównej licznik zatwierdzonych komentarzy dla każdego wpisu, pobierany zbiorczo z D1 i wyświetlany obok daty, czasu czytania oraz liczby wyświetleń.

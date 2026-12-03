@@ -1,0 +1,9 @@
+<!-- Koncepcja: spokojny finansowy cykl z bursztynowym punktem płatności. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Cyklo</title>
+  <rect width="512" height="512" rx="112" fill="#0b2f2b"/>
+  <rect x="15" y="15" width="482" height="482" rx="99" fill="none" stroke="#dff4ef" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M356 352A144 144 0 1 1 351 157" fill="none" stroke="#f4fbf9" stroke-width="46" stroke-linecap="round"/>
+  <path d="m337 111 72 19-55 51Z" fill="#5eead4"/>
+  <circle cx="145" cy="330" r="27" fill="#f5a524" stroke="#0b2f2b" stroke-width="10"/>
+</svg>
